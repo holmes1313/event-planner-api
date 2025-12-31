@@ -6,7 +6,7 @@ Content-Type: application/json
 {
     "email": "fastapi@packt.com",
     "password": "strong!",
-    "username": "fastpackt"
+    "events": []
 }
 
 ### user signin
@@ -40,7 +40,6 @@ POST http://0.0.0.0:8080/event/new
 Content-Type: application/json
 
 {
-    "id": 1,
     "title": "FastAPI Book Launch",
     "image": "https://linktomyimage.com/image.png",
     "description": "We will be discussing the contents of the FastAPI book in this event.Ensure to come with your own copy to win gifts!",
@@ -49,10 +48,24 @@ Content-Type: application/json
 }
 
 ### GET event ID
-GET http://0.0.0.0:8080/event/1
+GET http://0.0.0.0:8080/event/69559e896c3850983f4be8b0
 Content-Type: application/json
 
 
 ### DELETE event ID
-DELETE http://0.0.0.0:8080/event/1
+DELETE http://0.0.0.0:8080/event/69559e896c3850983f4be8b0
 Content-Type: application/json
+
+
+### PUT event ID
+PUT http://0.0.0.0:8080/event/69559e896c3850983f4be8b0
+Content-Type: application/json
+
+{
+    "_id": "69559e896c3850983f4be8b0",
+    "title": "FastAPI Book Launch",
+    "image": "https://linktomyimage.com/image.png",
+    "description": "We will be discussing the contents of the FastAPI book in this event.Ensure to come with your own copy to win gifts!",
+    "tags": ["python", "fastapi", "book", "launch"],
+    "location": "Hybrid"
+}
