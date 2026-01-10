@@ -9,6 +9,7 @@ from beanie import Document
 # Event represents the data as it exists in the database.
 # EventUpdate represents incoming API data for updates.
 class Event(Document):
+    creator: Optional[str] = None
     title: str
     image: str
     description: str

@@ -17,3 +17,14 @@ venv/
 
 # OS
 .DS_Store
+
+# MongoDB data directory (ignore internal DB files)
+database/WiredTiger*
+database/_mdb_catalog.wt
+database/collection-*.wt
+database/index-*.wt
+database/journal/
+database/diagnostic.data/
+database/mongod.lock
+database/sizeStorer.wt
+database/storage.bson
