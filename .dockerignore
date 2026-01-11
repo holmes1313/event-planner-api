@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Git
+.git
+.gitignore
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# MongoDB data files (keep database/*.py)
+database/WiredTiger*
+database/_mdb_catalog.wt
+database/collection-*.wt
+database/index-*.wt
+database/journal/
+database/diagnostic.data/
+database/mongod.lock
+database/sizeStorer.wt
+database/storage.bson

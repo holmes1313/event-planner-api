@@ -23,15 +23,15 @@ POST http://0.0.0.0:8080/user/signin
 Content-Type: application/json
 
 {
-    "email": "fastapi2@packt.com",
-    "password": "strong!"
+    "email": "fastapi@packt.com",
+    "password": "exemplary"
 }
 
 ### user signin OAuth2 form request
 POST http://0.0.0.0:8080/user/signin
 Content-Type: application/x-www-form-urlencoded
 
-username=fastapi2@packt.com&password=exemplary
+username=fastapi@packt.com&password=exemplary
 
 ### wrong user signin
 POST http://0.0.0.0:8080/user/signin
